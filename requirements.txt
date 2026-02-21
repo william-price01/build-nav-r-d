@@ -1,0 +1,5 @@
+openai>=1.40.0
+numpy>=1.26.0
+python-dotenv>=1.0.1
+pdf2image>=1.17.0
+Pillow>=10.4.0
