@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+output/*.json
+vector_store/index.npz
+vector_store/index_meta.json
